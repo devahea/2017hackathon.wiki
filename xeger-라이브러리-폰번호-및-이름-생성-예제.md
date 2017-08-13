@@ -8,9 +8,7 @@
 			assertTrue(text.matches(regex));
 		}
 	}
-`
 
-`
 	@Test
 	public void 한글() {
 		String regex = "([김이박]{1})([가-힣]{2,3})";
